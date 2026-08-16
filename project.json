@@ -1,0 +1,14 @@
+{
+  "name": "matplotlib-crop-yield-story",
+  "title": "Matplotlib Crop Yield Story",
+  "niche": "visual explanation of crop yield drivers",
+  "target_user": "agriculture researchers",
+  "primary_skill": "Matplotlib visualization",
+  "secondary_skills": "Pandas, storytelling, uncertainty",
+  "stack": "Python, Matplotlib, Pandas",
+  "kind": "python",
+  "workflow": "Transform crop observations into annotated comparative charts.",
+  "expected_output": "Exported chart set and narrative report.",
+  "logic": "crop-story",
+  "language": ""
+}
